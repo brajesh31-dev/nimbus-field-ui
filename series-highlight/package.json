@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-series-highlight",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Show or hide real sample series independently.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "series-highlight"
+  },
+  "exports": {
+    ".": "./series-highlight.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "series-highlight.js",
+    "series-highlight.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
