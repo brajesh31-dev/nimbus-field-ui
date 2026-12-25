@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-dew-observation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mark wet zones on an inspection plate and wipe it clean.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "dew-observation"
+  },
+  "exports": {
+    ".": "./dew-observation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "dew-observation.js",
+    "dew-observation.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
