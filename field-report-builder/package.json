@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-field-report-builder",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select actual observations, review and unlock an exact report snapshot.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "field-report-builder"
+  },
+  "exports": {
+    ".": "./field-report-builder.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "field-report-builder.js",
+    "field-report-builder.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
