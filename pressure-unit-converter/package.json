@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-pressure-unit-converter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Convert manual pressure readings between hPa and inHg without losing canonical values.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "pressure-unit-converter"
+  },
+  "exports": {
+    ".": "./pressure-unit-converter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "pressure-unit-converter.js",
+    "pressure-unit-converter.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
