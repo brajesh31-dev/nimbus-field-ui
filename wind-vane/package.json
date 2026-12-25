@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-wind-vane",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set a bearing by dragging the needle or moving the native range.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "wind-vane"
+  },
+  "exports": {
+    ".": "./wind-vane.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wind-vane.js",
+    "wind-vane.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
