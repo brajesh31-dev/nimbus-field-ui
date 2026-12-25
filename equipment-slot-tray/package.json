@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-equipment-slot-tray",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Move equipment into free slots, preserving the inventory.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "equipment-slot-tray"
+  },
+  "exports": {
+    ".": "./equipment-slot-tray.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "equipment-slot-tray.js",
+    "equipment-slot-tray.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
