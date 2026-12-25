@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-local-image-attachment",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Preview a validated local image file without uploading it.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "local-image-attachment"
+  },
+  "exports": {
+    ".": "./local-image-attachment.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "local-image-attachment.js",
+    "local-image-attachment.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
