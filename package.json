@@ -22,7 +22,13 @@
     "./thermal-unit-converter": "./thermal-unit-converter/thermal-unit-converter.js",
     "./pressure-unit-converter": "./pressure-unit-converter/pressure-unit-converter.js",
     "./rain-rate-calculator": "./rain-rate-calculator/rain-rate-calculator.js",
-    "./snow-water-ratio": "./snow-water-ratio/snow-water-ratio.js"
+    "./snow-water-ratio": "./snow-water-ratio/snow-water-ratio.js",
+    "./sky-aperture": "./sky-aperture/sky-aperture.js",
+    "./light-intensity-meter": "./light-intensity-meter/light-intensity-meter.js",
+    "./shadow-azimuth": "./shadow-azimuth/shadow-azimuth.js",
+    "./sun-position-note": "./sun-position-note/sun-position-note.js",
+    "./horizon-survey": "./horizon-survey/horizon-survey.js",
+    "./lens-filter-comparison": "./lens-filter-comparison/lens-filter-comparison.js"
   },
   "files": [
     "wind-vane",
@@ -55,7 +61,13 @@
     "thermal-unit-converter",
     "pressure-unit-converter",
     "rain-rate-calculator",
-    "snow-water-ratio"
+    "snow-water-ratio",
+    "sky-aperture",
+    "light-intensity-meter",
+    "shadow-azimuth",
+    "sun-position-note",
+    "horizon-survey",
+    "lens-filter-comparison"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
