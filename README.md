@@ -37,7 +37,7 @@ Each component is an independent custom element with dedicated WebP assets, Java
 
 ## Project status
 
-The target is **90 distinct components**. The [catalog](docs/CATALOG.md) describes the exact source inventory; the [live gallery](https://brajesh31-dev.github.io/nimbus-field-ui/) shows what has deployed. GitHub Actions browser testing and package validation are required before final release.
+The source includes **90 distinct components** (270 original component WebP layers, plus the gallery illustration). The [catalog](docs/CATALOG.md) describes the exact source inventory; the [live gallery](https://brajesh31-dev.github.io/nimbus-field-ui/) shows what has deployed. GitHub Actions browser testing and package validation are required before final release.
 
 | Family | Examples |
 |---|---|
@@ -109,7 +109,9 @@ GitHub Pages deploys via GitHub Actions. Final releases will include per-compone
 | [Architecture](docs/ARCHITECTURE.md) | State and code organization |
 | [Choreography](docs/CHOREOGRAPHY.md) | Illustrated mechanisms, reversal and timing |
 | [Accessibility](docs/ACCESSIBILITY.md) | Native inputs and reduced motion |
-| [Installation](docs/INSTALL.md) | Package workflow |
+| [Installation](docs/INSTALL.md) | All 90 install commands and umbrella installation |
+| [Release verification](docs/RELEASE.md) | Browser, archive, registry and deployment gates |
+| [LLM guide](llms.txt) | Concise component and integration context |
 | [Contributing](CONTRIBUTING.md) | Development contributions |
 | [Security](SECURITY.md) | Security reporting |
 
