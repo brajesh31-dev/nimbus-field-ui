@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-import",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Validate actual local CSV files and apply only a complete valid preview.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-import"
+  },
+  "exports": {
+    ".": "./observation-import.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-import.js",
+    "observation-import.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
