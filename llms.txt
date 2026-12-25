@@ -1,2 +1,13 @@
 # Nimbus Field UI
-Original alpine field controls for accessible web applications. Each root component folder contains a standalone HTML demo, CSS, ES module, package manifest, and original WebP images. Data entry is local; not live forecast or safety advice.
+
+Original tactile alpine field instrument web components. 90 independent modules. Each component is a folder at the repository root containing its own HTML, CSS, JS, three original WebP layers, license, notice, README and package manifest.
+
+- Gallery: https://brajesh31-dev.github.io/nimbus-field-ui/
+- Source: https://github.com/brajesh31-dev/nimbus-field-ui
+- Catalog: docs/CATALOG.md
+- Interaction and artwork: docs/CHOREOGRAPHY.md
+- Install commands: docs/INSTALL.md
+- Accessibility: docs/ACCESSIBILITY.md
+- Architecture: docs/ARCHITECTURE.md
+
+Import a component by its scoped individual package or umbrella subpath. Use a native form with a named custom element. Prefer the existing public value/form state and change behavior rather than accessing internal shadow DOM. Images and effects are decorative layers that reflect genuine control state. No forecast, emergency alert, safety certification, location tracking, telemetry, or upload service. File imports and exports remain local. Registry publication is GitHub Packages only.
