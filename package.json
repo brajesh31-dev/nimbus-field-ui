@@ -43,7 +43,16 @@
     "./sample-label": "./sample-label/sample-label.js",
     "./sample-depth-range": "./sample-depth-range/sample-depth-range.js",
     "./measurement-replicate-grid": "./measurement-replicate-grid/measurement-replicate-grid.js",
-    "./measurement-median": "./measurement-median/measurement-median.js"
+    "./measurement-median": "./measurement-median/measurement-median.js",
+    "./measurement-spread": "./measurement-spread/measurement-spread.js",
+    "./outlier-review": "./outlier-review/outlier-review.js",
+    "./sensor-offset": "./sensor-offset/sensor-offset.js",
+    "./sensor-precision": "./sensor-precision/sensor-precision.js",
+    "./field-unit-selector": "./field-unit-selector/field-unit-selector.js",
+    "./measurement-uncertainty": "./measurement-uncertainty/measurement-uncertainty.js",
+    "./station-marker": "./station-marker/station-marker.js",
+    "./station-code": "./station-code/station-code.js",
+    "./elevation-profile": "./elevation-profile/elevation-profile.js"
   },
   "files": [
     "wind-vane",
@@ -97,7 +106,16 @@
     "sample-label",
     "sample-depth-range",
     "measurement-replicate-grid",
-    "measurement-median"
+    "measurement-median",
+    "measurement-spread",
+    "outlier-review",
+    "sensor-offset",
+    "sensor-precision",
+    "field-unit-selector",
+    "measurement-uncertainty",
+    "station-marker",
+    "station-code",
+    "elevation-profile"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
