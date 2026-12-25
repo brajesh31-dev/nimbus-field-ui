@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-equipment-checklist",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Confirm inspected equipment only after all required items are marked.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "equipment-checklist"
+  },
+  "exports": {
+    ".": "./equipment-checklist.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "equipment-checklist.js",
+    "equipment-checklist.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
