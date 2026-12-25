@@ -10,7 +10,10 @@
     "./rain-gauge": "./rain-gauge/rain-gauge.js",
     "./pressure-calibration": "./pressure-calibration/pressure-calibration.js",
     "./cloud-cover-grid": "./cloud-cover-grid/cloud-cover-grid.js",
-    "./dew-observation": "./dew-observation/dew-observation.js"
+    "./dew-observation": "./dew-observation/dew-observation.js",
+    "./snow-depth": "./snow-depth/snow-depth.js",
+    "./visibility-scope": "./visibility-scope/visibility-scope.js",
+    "./cup-anemometer": "./cup-anemometer/cup-anemometer.js"
   },
   "files": [
     "wind-vane",
@@ -30,7 +33,11 @@
     "llms.txt",
     "pressure-calibration",
     "cloud-cover-grid",
-    "dew-observation"
+    "dew-observation",
+    "snow-depth",
+    "visibility-scope",
+    "cup-anemometer",
+    "gallery-art"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
