@@ -34,7 +34,16 @@
     "./fog-observation-map": "./fog-observation-map/fog-observation-map.js",
     "./twilight-observation": "./twilight-observation/twilight-observation.js",
     "./star-visibility-count": "./star-visibility-count/star-visibility-count.js",
-    "./sky-photo-comparison": "./sky-photo-comparison/sky-photo-comparison.js"
+    "./sky-photo-comparison": "./sky-photo-comparison/sky-photo-comparison.js",
+    "./sampling-timer": "./sampling-timer/sampling-timer.js",
+    "./observation-interval": "./observation-interval/observation-interval.js",
+    "./sample-count-stepper": "./sample-count-stepper/sample-count-stepper.js",
+    "./sampling-sequence": "./sampling-sequence/sampling-sequence.js",
+    "./instrument-readiness": "./instrument-readiness/instrument-readiness.js",
+    "./sample-label": "./sample-label/sample-label.js",
+    "./sample-depth-range": "./sample-depth-range/sample-depth-range.js",
+    "./measurement-replicate-grid": "./measurement-replicate-grid/measurement-replicate-grid.js",
+    "./measurement-median": "./measurement-median/measurement-median.js"
   },
   "files": [
     "wind-vane",
@@ -79,7 +88,16 @@
     "fog-observation-map",
     "twilight-observation",
     "star-visibility-count",
-    "sky-photo-comparison"
+    "sky-photo-comparison",
+    "sampling-timer",
+    "observation-interval",
+    "sample-count-stepper",
+    "sampling-sequence",
+    "instrument-readiness",
+    "sample-label",
+    "sample-depth-range",
+    "measurement-replicate-grid",
+    "measurement-median"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
