@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-elevation-profile",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter four local elevation observations and report spread.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "elevation-profile"
+  },
+  "exports": {
+    ".": "./elevation-profile.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "elevation-profile.js",
+    "elevation-profile.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
