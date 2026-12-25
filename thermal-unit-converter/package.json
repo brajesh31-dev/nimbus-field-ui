@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-thermal-unit-converter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Convert temperatures in both directions without rounding the canonical value.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "thermal-unit-converter"
+  },
+  "exports": {
+    ".": "./thermal-unit-converter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "thermal-unit-converter.js",
+    "thermal-unit-converter.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
