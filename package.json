@@ -13,7 +13,10 @@
     "./dew-observation": "./dew-observation/dew-observation.js",
     "./snow-depth": "./snow-depth/snow-depth.js",
     "./visibility-scope": "./visibility-scope/visibility-scope.js",
-    "./cup-anemometer": "./cup-anemometer/cup-anemometer.js"
+    "./cup-anemometer": "./cup-anemometer/cup-anemometer.js",
+    "./gust-recorder": "./gust-recorder/gust-recorder.js",
+    "./humidity-dial": "./humidity-dial/humidity-dial.js",
+    "./wind-rose-tally": "./wind-rose-tally/wind-rose-tally.js"
   },
   "files": [
     "wind-vane",
@@ -37,7 +40,10 @@
     "snow-depth",
     "visibility-scope",
     "cup-anemometer",
-    "gallery-art"
+    "gallery-art",
+    "gust-recorder",
+    "humidity-dial",
+    "wind-rose-tally"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
