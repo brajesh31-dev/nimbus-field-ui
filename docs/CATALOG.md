@@ -64,5 +64,32 @@
 | Daily Observation Calendar | nimbus-daily-observation-calendar | Choose calendar dates and mark completed local observations. |
 | Observation Timestamp | nimbus-observation-timestamp | Validate a local date and time with an explicitly selected UTC offset. |
 | Observation Note | nimbus-observation-note | Edit, save, discard and undo independent local observation notes. |
+| Observation Tags | nimbus-observation-tags | Add, remove and undo unique normalized observation labels. |
+| Weather Diary Filter | nimbus-weather-diary-filter | Filter a local sample diary by station, condition and search. |
+| Reading Timeline | nimbus-reading-timeline | Scrub four recorded snapshots through a tactile timeline. |
+| Reading Compare | nimbus-reading-compare | Compare two recorded readings and reverse the signed difference. |
+| Series Highlight | nimbus-series-highlight | Show or hide real sample series independently. |
+| Local Chart Range | nimbus-local-chart-range | Constrain sample indices and compute a mean excluding missing data. |
+| Observation Sorting | nimbus-observation-sorting | Stable sort of recorded sample rows by time or value. |
+| Missing Sample Marker | nimbus-missing-sample-marker | Mark absent samples explicitly while preserving actual zero values. |
+| Observation Approval | nimbus-observation-approval | Review and confirm an exact local observation snapshot. |
+| Observation Correction | nimbus-observation-correction | Apply and undo corrections without changing the original observation. |
+| Station Bookmark | nimbus-station-bookmark | Save independent local station bookmarks using physical ribbon markers. |
+| Observation Archive | nimbus-observation-archive | Find and select exact local archive records by date and category. |
+| Field Navigation | nimbus-field-navigation | Use real fragment navigation with mobile menu and active state. |
+| Instrument Search | nimbus-instrument-search | Search and filter a real subset of instrument names. |
+| Collection Tabs | nimbus-collection-tabs | Switch actual instrument collection panels using accessible tabs. |
+| Local Preferences | nimbus-local-preferences | Store local preferred units and this control’s motion preference. |
+| Observation Import | nimbus-observation-import | Validate actual local CSV files and apply only a complete valid preview. |
+| Observation Export | nimbus-observation-export | Download local sample rows as exact CSV or JSON. |
+| Report Field Selector | nimbus-report-field-selector | Choose report columns and view an exact selected-column preview. |
+| Chart Label Editor | nimbus-chart-label-editor | Validate and apply chart labels with undo and draft discard. |
+| Local Image Attachment | nimbus-local-image-attachment | Preview a validated local image file without uploading it. |
+| Sample Print Preview | nimbus-sample-print-preview | Generate a printable local observation document with optional notes. |
+| Station Summary | nimbus-station-summary | Apply three validated readings and show exact summary statistics. |
+| Shift Handover | nimbus-shift-handover | Review and confirm a local shift handover with required summary. |
+| Field Report Builder | nimbus-field-report-builder | Select actual observations, review and unlock an exact report snapshot. |
+| Report Checklist | nimbus-report-checklist | Track four required report completion states from validated fields. |
+| Final Observation Board | nimbus-final-observation-board | Validate four readings and export an exact reviewed JSON snapshot. |
 
-Current build: 63 of 90 target controls.
+Current build: 90 of 90 target controls.
