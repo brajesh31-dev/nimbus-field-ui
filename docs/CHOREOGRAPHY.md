@@ -29,6 +29,19 @@ Nimbus Field is a manual observation instrument collection, not a weather inform
 | Horizon Survey | ridge, sighting tool, marker | Each direction stores its measured angle; preview moves marker and undo restores prior sample. |
 | Lens Filter Comparison | neutral/amber lens rings, same original scene | Pointer and keyboard reveal control the split; swap reverses filter sides, center restores midpoint. |
 
+| Cloud Form Picker | three independent cloud sprites | Native checkbox selections move and emphasize the selected cloud forms. |
+| Cloud Layer Arrangement | distinct cloud specimen strips | Reorders actual visual DOM, with stable focus, FLIP-style motion and undo. |
+| Fog Observation Map | terrain board, mist, fog | Paints each cell with selected observed category; clear and undo are exact. |
+| Twilight Observation | dusk scene, timepiece, marker | Computes same-day/next-day interval and shades scene without astronomical prediction. |
+| Star Visibility Count | dark inspection board, glass stars, counter | Twelve independent toggles illuminate actual selected points and turn the count wheel. |
+| Sky Photo Comparison | two slide frames, brass divider | Decodes local allowed file types; compare by reveal, swap, clear; no upload. |
+| Sampling Timer | pocket watch face, hand, plunger | Monotonic countdown, pause/resume/reset, visual rotation follows remaining time. |
+| Observation Interval | calibrated strip, two limit markers | Native ranges enforce 15-minute minimum and preserve same-day order. |
+| Sample Count Stepper | two mechanical readouts and colored plunger keys | Independent counters, exact undo and clear, limits at 999 each. |
+| Sampling Sequence | enamel tags, grip, marker | Drag or buttons reorder actual DOM; undo and reset restore exact sequence. |
+| Instrument Readiness | open case, modules, latch | Each check controls a visual slot; reference depends on power/inventory. |
+| Sample Label | archival tag, loop, stamp | Draft validation, apply snapshot, stamp movement, discard restores reviewed data. |
+
 ## Accessibility and timing
 
 Native buttons/ranges/radio groups/number inputs support keyboard use and disabled states; controls serialize canonical values via form-associated custom elements. Decorative instruments have hidden image layers and labels/outputs for the same state. Motion uses finite CSS transitions and reduced-motion rules; continuous animations (rotor/drop) are stopped for zero, disabled, or reduced motion. CSS transitions are brief, typically 220–450 ms, tuned by mechanism.
