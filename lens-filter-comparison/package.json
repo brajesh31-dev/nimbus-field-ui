@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-lens-filter-comparison",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reveal two optical appearances of a single original mountain scene.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "lens-filter-comparison"
+  },
+  "exports": {
+    ".": "./lens-filter-comparison.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "lens-filter-comparison.js",
+    "lens-filter-comparison.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
