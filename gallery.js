@@ -38,6 +38,15 @@ import './sample-label/sample-label.js?v=36';
 import './sample-depth-range/sample-depth-range.js?v=39';
 import './measurement-replicate-grid/measurement-replicate-grid.js?v=39';
 import './measurement-median/measurement-median.js?v=39';
+import './measurement-spread/measurement-spread.js?v=42';
+import './outlier-review/outlier-review.js?v=42';
+import './sensor-offset/sensor-offset.js?v=42';
+import './sensor-precision/sensor-precision.js?v=45';
+import './field-unit-selector/field-unit-selector.js?v=45';
+import './measurement-uncertainty/measurement-uncertainty.js?v=45';
+import './station-marker/station-marker.js?v=48';
+import './station-code/station-code.js?v=48';
+import './elevation-profile/elevation-profile.js?v=48';
 const search=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#filter-count');const entries=[...document.querySelectorAll('.control')];
 function filter(){let q=search.value.trim().toLowerCase(),c=category.value;let shown=0;for(let e of entries){const h=e.querySelector('header');let text=h.textContent.toLowerCase(),cat=h.querySelector('span').textContent.split('·').at(-1).trim();let match=text.includes(q)&&(!c||c===cat);e.hidden=!match;if(match)shown++}count.textContent=shown+' shown'}
 search.addEventListener('input',filter);category.addEventListener('change',filter);document.querySelector('#reset-filters').addEventListener('click',()=>{search.value='';category.value='';filter()});
