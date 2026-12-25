@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-field-pack-capacity",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Allocate equipment by mass while respecting the entered pack limit.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "field-pack-capacity"
+  },
+  "exports": {
+    ".": "./field-pack-capacity.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "field-pack-capacity.js",
+    "field-pack-capacity.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
