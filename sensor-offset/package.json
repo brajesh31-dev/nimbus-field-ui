@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sensor-offset",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Adjust each of three independent channel corrections.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sensor-offset"
+  },
+  "exports": {
+    ".": "./sensor-offset.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sensor-offset.js",
+    "sensor-offset.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
