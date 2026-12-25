@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-daily-observation-calendar",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose calendar dates and mark completed local observations.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "daily-observation-calendar"
+  },
+  "exports": {
+    ".": "./daily-observation-calendar.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "daily-observation-calendar.js",
+    "daily-observation-calendar.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
