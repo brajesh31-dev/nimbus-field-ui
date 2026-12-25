@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-cloud-layer-arrangement",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reorder three illustrated cloud-layer observations and undo changes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "cloud-layer-arrangement"
+  },
+  "exports": {
+    ".": "./cloud-layer-arrangement.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cloud-layer-arrangement.js",
+    "cloud-layer-arrangement.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
