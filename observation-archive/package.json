@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-archive",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Find and select exact local archive records by date and category.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-archive"
+  },
+  "exports": {
+    ".": "./observation-archive.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-archive.js",
+    "observation-archive.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
