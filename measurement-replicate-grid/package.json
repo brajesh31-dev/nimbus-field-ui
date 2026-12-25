@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-measurement-replicate-grid",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter three independent measurements and compute arithmetic mean.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "measurement-replicate-grid"
+  },
+  "exports": {
+    ".": "./measurement-replicate-grid.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "measurement-replicate-grid.js",
+    "measurement-replicate-grid.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
