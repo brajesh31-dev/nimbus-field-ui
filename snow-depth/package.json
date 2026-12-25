@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-snow-depth",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set snow depth by moving the physical marker or native range.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "snow-depth"
+  },
+  "exports": {
+    ".": "./snow-depth.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "snow-depth.js",
+    "snow-depth.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
