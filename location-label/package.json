@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-location-label",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Apply a validated location name and station code to a field sign.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "location-label"
+  },
+  "exports": {
+    ".": "./location-label.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "location-label.js",
+    "location-label.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
