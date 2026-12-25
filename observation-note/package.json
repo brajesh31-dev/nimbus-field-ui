@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-note",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Edit, save, discard and undo independent local observation notes.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-note"
+  },
+  "exports": {
+    ".": "./observation-note.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-note.js",
+    "observation-note.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
