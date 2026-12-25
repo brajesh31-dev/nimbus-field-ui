@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-terrain-aspect",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record a manual compass bearing with a reversible pointer.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "terrain-aspect"
+  },
+  "exports": {
+    ".": "./terrain-aspect.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "terrain-aspect.js",
+    "terrain-aspect.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
