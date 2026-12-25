@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-shelter-orientation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compare two manual compass orientations and their shortest angular separation.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "shelter-orientation"
+  },
+  "exports": {
+    ".": "./shelter-orientation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "shelter-orientation.js",
+    "shelter-orientation.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
