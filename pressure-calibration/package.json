@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-pressure-calibration",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Apply a bounded manual offset to a recorded pressure reading.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "pressure-calibration"
+  },
+  "exports": {
+    ".": "./pressure-calibration.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "pressure-calibration.js",
+    "pressure-calibration.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
