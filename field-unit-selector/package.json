@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-field-unit-selector",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Choose a display unit preset without mutating existing measurements.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "field-unit-selector"
+  },
+  "exports": {
+    ".": "./field-unit-selector.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "field-unit-selector.js",
+    "field-unit-selector.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
