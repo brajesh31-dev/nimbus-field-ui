@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-instrument-mount",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select a free mounting position while preserving occupied positions.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "instrument-mount"
+  },
+  "exports": {
+    ".": "./instrument-mount.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "instrument-mount.js",
+    "instrument-mount.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
