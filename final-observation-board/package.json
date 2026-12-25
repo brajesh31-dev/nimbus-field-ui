@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-final-observation-board",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Validate four readings and export an exact reviewed JSON snapshot.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "final-observation-board"
+  },
+  "exports": {
+    ".": "./final-observation-board.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "final-observation-board.js",
+    "final-observation-board.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
