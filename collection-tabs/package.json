@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-collection-tabs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Switch actual instrument collection panels using accessible tabs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "collection-tabs"
+  },
+  "exports": {
+    ".": "./collection-tabs.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "collection-tabs.js",
+    "collection-tabs.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
