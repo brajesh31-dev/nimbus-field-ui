@@ -7,7 +7,10 @@
   "exports": {
     "./wind-vane": "./wind-vane/wind-vane.js",
     "./temperature-threshold": "./temperature-threshold/temperature-threshold.js",
-    "./rain-gauge": "./rain-gauge/rain-gauge.js"
+    "./rain-gauge": "./rain-gauge/rain-gauge.js",
+    "./pressure-calibration": "./pressure-calibration/pressure-calibration.js",
+    "./cloud-cover-grid": "./cloud-cover-grid/cloud-cover-grid.js",
+    "./dew-observation": "./dew-observation/dew-observation.js"
   },
   "files": [
     "wind-vane",
@@ -24,7 +27,10 @@
     "SECURITY.md",
     "CONTRIBUTING.md",
     "CODE_OF_CONDUCT.md",
-    "llms.txt"
+    "llms.txt",
+    "pressure-calibration",
+    "cloud-cover-grid",
+    "dew-observation"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
