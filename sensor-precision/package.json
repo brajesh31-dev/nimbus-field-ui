@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sensor-precision",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Change number of displayed decimal places without altering raw value.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sensor-precision"
+  },
+  "exports": {
+    ".": "./sensor-precision.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sensor-precision.js",
+    "sensor-precision.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
