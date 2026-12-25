@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+globalThis.HTMLElement=class {};
+globalThis.customElements={get:()=>undefined,define:()=>{}};
+const {parseObservationCSV}=await import('../observation-import/observation-import.js');
+const {serializeObservations}=await import('../observation-export/observation-export.js');
+const cases=['id,station,temperature\nA,"North, Ridge",0\nB,Pass,12.5\n','\uFEFFid,station,temperature\r\nA,"North, Ridge",0\r\nB,Pass,12.5\r\n'];
+for(const text of cases)assert.deepEqual(parseObservationCSV(text),[{id:'A',station:'North, Ridge',temperature:0},{id:'B',station:'Pass',temperature:12.5}]);
+for(const text of ['id,station,temperature\nA,North,999','id,station,temperature\nA,North,','id,station,temperature\nA,North,1\nA,Pass,2','id,station,temperature\nA,"North,1','id,station,temperature\nA,"North"x,1','wrong,station,temperature\nA,North,1','id,station,temperature\n','id,station,temperature\nA,North,0x1'])assert.throws(()=>parseObservationCSV(text));
+assert.equal(serializeObservations('csv',false),'id,station,temperature\r\nNF-01,North Ridge,12.5\r\nNF-02,South Pass,0\r\n');
+assert.ok(serializeObservations('csv',true).includes('"Clear, calm"'));assert.ok(serializeObservations('csv',true).includes('"""Zero"" observed"'));
+assert.ok(JSON.parse(serializeObservations('json',true))[0].note);assert.equal('note' in JSON.parse(serializeObservations('json',false))[0],false);
+console.log('CSV parser and export serialization cases passed');
