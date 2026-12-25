@@ -24,7 +24,7 @@ jobs:
       - run: |
           mkdir -p _site
           cp index.html gallery.css gallery.js _site/
-          cp -R docs _site/
+          cp -R docs gallery-art _site/
           node --input-type=module -e "import {readFileSync,cpSync} from 'node:fs'; const p=JSON.parse(readFileSync('package.json','utf8')); for(const key of Object.keys(p.exports)){const dir=key.slice(2); if(!/^[a-z-]+$/.test(dir))throw Error('Invalid component path'); cpSync(dir,'_site/'+dir,{recursive:true});}"
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
