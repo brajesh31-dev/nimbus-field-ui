@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-shift-handover",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Review and confirm a local shift handover with required summary.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "shift-handover"
+  },
+  "exports": {
+    ".": "./shift-handover.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "shift-handover.js",
+    "shift-handover.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
