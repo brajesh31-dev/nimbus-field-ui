@@ -28,7 +28,13 @@
     "./shadow-azimuth": "./shadow-azimuth/shadow-azimuth.js",
     "./sun-position-note": "./sun-position-note/sun-position-note.js",
     "./horizon-survey": "./horizon-survey/horizon-survey.js",
-    "./lens-filter-comparison": "./lens-filter-comparison/lens-filter-comparison.js"
+    "./lens-filter-comparison": "./lens-filter-comparison/lens-filter-comparison.js",
+    "./cloud-form-picker": "./cloud-form-picker/cloud-form-picker.js",
+    "./cloud-layer-arrangement": "./cloud-layer-arrangement/cloud-layer-arrangement.js",
+    "./fog-observation-map": "./fog-observation-map/fog-observation-map.js",
+    "./twilight-observation": "./twilight-observation/twilight-observation.js",
+    "./star-visibility-count": "./star-visibility-count/star-visibility-count.js",
+    "./sky-photo-comparison": "./sky-photo-comparison/sky-photo-comparison.js"
   },
   "files": [
     "wind-vane",
@@ -67,7 +73,13 @@
     "shadow-azimuth",
     "sun-position-note",
     "horizon-survey",
-    "lens-filter-comparison"
+    "lens-filter-comparison",
+    "cloud-form-picker",
+    "cloud-layer-arrangement",
+    "fog-observation-map",
+    "twilight-observation",
+    "star-visibility-count",
+    "sky-photo-comparison"
   ],
   "scripts": {
     "check": "node tests/check.mjs",
