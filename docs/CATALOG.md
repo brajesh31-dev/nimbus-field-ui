@@ -10,5 +10,8 @@
 | Snow Depth | nimbus-snow-depth | Set a physical depth marker on the snow profile. |
 | Visibility Scope | nimbus-visibility-scope | Select the farthest observed landmark. |
 | Cup Anemometer | nimbus-cup-anemometer | Average three recorded wind samples. |
+| Gust Recorder | nimbus-gust-recorder | Record manual gust observations and the peak. |
+| Humidity Dial | nimbus-humidity-dial | Adjust manual relative humidity by rotating a dial. |
+| Wind Rose Tally | nimbus-wind-rose-tally | Count direction observations with reversible pegs. |
 
-Current build: 9 of 90 target controls.
+Current build: 12 of 90 target controls.
