@@ -1,0 +1,1 @@
+Nimbus Field UI uses originally generated and hand-integrated instrument image layers. No external assets or live forecast services are included. MIT applies to the source code. Local readings are for demonstration only.
