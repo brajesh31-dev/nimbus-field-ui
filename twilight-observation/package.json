@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-twilight-observation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate the duration of two manually observed times, including midnight rollover.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "twilight-observation"
+  },
+  "exports": {
+    ".": "./twilight-observation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "twilight-observation.js",
+    "twilight-observation.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
