@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-calibration-date",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Stamp a validated calendar date, with independent draft and undo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "calibration-date"
+  },
+  "exports": {
+    ".": "./calibration-date.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "calibration-date.js",
+    "calibration-date.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
