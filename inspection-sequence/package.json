@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-inspection-sequence",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reorder actual inspection tasks using drag or move buttons.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "inspection-sequence"
+  },
+  "exports": {
+    ".": "./inspection-sequence.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "inspection-sequence.js",
+    "inspection-sequence.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
