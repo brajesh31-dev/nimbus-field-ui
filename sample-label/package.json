@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sample-label",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Validate and apply an independent sample identifier and observation date.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sample-label"
+  },
+  "exports": {
+    ".": "./sample-label.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sample-label.js",
+    "sample-label.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
