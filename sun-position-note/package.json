@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sun-position-note",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record manual elevation and azimuth values independently.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sun-position-note"
+  },
+  "exports": {
+    ".": "./sun-position-note.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sun-position-note.js",
+    "sun-position-note.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
