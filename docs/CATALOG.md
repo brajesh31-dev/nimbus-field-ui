@@ -19,5 +19,11 @@
 | Pressure Unit Converter | nimbus-pressure-unit-converter | Reverse hPa and inHg without losing the recorded value. |
 | Rain Rate Calculator | nimbus-rain-rate-calculator | Calculate mean rain rate from an amount and duration. |
 | Snow Water Ratio | nimbus-snow-water-ratio | Compare snow depth with measured meltwater. |
+| Sky Aperture | nimbus-sky-aperture | Link or independently adjust the optical viewing dimensions. |
+| Light Intensity Meter | nimbus-light-intensity-meter | Enter lux and choose automatic or manual meter scale. |
+| Shadow Azimuth | nimbus-shadow-azimuth | Show the opposite shadow direction to an entered bearing. |
+| Sun Position Note | nimbus-sun-position-note | Record independent light azimuth and elevation. |
+| Horizon Survey | nimbus-horizon-survey | Record eight separate horizon elevation estimates. |
+| Lens Filter Comparison | nimbus-lens-filter-comparison | Compare neutral and warm optical appearances by dragging the reveal. |
 
-Current build: 18 of 90 target controls.
+Current build: 24 of 90 target controls.
