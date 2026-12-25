@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-fog-observation-map",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mark nine observation zones individually as clear, mist or fog.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "fog-observation-map"
+  },
+  "exports": {
+    ".": "./fog-observation-map.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "fog-observation-map.js",
+    "fog-observation-map.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
