@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-cloud-form-picker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select independent observed cloud forms.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "cloud-form-picker"
+  },
+  "exports": {
+    ".": "./cloud-form-picker.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cloud-form-picker.js",
+    "cloud-form-picker.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
