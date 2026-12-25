@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-instrument-search",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Search and filter a real subset of instrument names.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "instrument-search"
+  },
+  "exports": {
+    ".": "./instrument-search.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "instrument-search.js",
+    "instrument-search.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
