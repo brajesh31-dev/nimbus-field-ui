@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-rain-rate-calculator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculate the arithmetic rate from observed amount and duration.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "rain-rate-calculator"
+  },
+  "exports": {
+    ".": "./rain-rate-calculator.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "rain-rate-calculator.js",
+    "rain-rate-calculator.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
