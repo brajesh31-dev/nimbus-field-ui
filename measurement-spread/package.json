@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-measurement-spread",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter four values and find their exact minimum, maximum, and spread.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "measurement-spread"
+  },
+  "exports": {
+    ".": "./measurement-spread.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "measurement-spread.js",
+    "measurement-spread.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
