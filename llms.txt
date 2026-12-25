@@ -1,0 +1,2 @@
+# Nimbus Field UI
+Original alpine field controls for accessible web applications. Each root component folder contains a standalone HTML demo, CSS, ES module, package manifest, and original WebP images. Data entry is local; not live forecast or safety advice.
