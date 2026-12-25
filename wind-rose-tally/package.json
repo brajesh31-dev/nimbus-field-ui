@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-wind-rose-tally",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Accumulate direction counts and identify all tied dominant directions.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "wind-rose-tally"
+  },
+  "exports": {
+    ".": "./wind-rose-tally.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "wind-rose-tally.js",
+    "wind-rose-tally.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
