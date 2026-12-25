@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-tags",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Add, remove and undo unique normalized observation labels.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-tags"
+  },
+  "exports": {
+    ".": "./observation-tags.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-tags.js",
+    "observation-tags.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
