@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-horizon-survey",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record independent elevation estimates for eight bearings.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "horizon-survey"
+  },
+  "exports": {
+    ".": "./horizon-survey.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "horizon-survey.js",
+    "horizon-survey.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
