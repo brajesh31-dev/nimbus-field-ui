@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-site-slope",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter a signed slope angle and tilt a physical model.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "site-slope"
+  },
+  "exports": {
+    ".": "./site-slope.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "site-slope.js",
+    "site-slope.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
