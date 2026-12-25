@@ -13,5 +13,11 @@
 | Gust Recorder | nimbus-gust-recorder | Record manual gust observations and the peak. |
 | Humidity Dial | nimbus-humidity-dial | Adjust manual relative humidity by rotating a dial. |
 | Wind Rose Tally | nimbus-wind-rose-tally | Count direction observations with reversible pegs. |
+| Frost Tile | nimbus-frost-tile | Estimate frost coverage in four independent zones. |
+| Ground Temperature Profile | nimbus-ground-temperature-profile | Record independent readings at three ground depths. |
+| Thermal Unit Converter | nimbus-thermal-unit-converter | Reverse Celsius and Fahrenheit while preserving the observation. |
+| Pressure Unit Converter | nimbus-pressure-unit-converter | Reverse hPa and inHg without losing the recorded value. |
+| Rain Rate Calculator | nimbus-rain-rate-calculator | Calculate mean rain rate from an amount and duration. |
+| Snow Water Ratio | nimbus-snow-water-ratio | Compare snow depth with measured meltwater. |
 
-Current build: 12 of 90 target controls.
+Current build: 18 of 90 target controls.
