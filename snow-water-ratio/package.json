@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-snow-water-ratio",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Compute a ratio of two measured depths, including zero handling.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "snow-water-ratio"
+  },
+  "exports": {
+    ".": "./snow-water-ratio.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "snow-water-ratio.js",
+    "snow-water-ratio.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
