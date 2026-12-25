@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-missing-sample-marker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Mark absent samples explicitly while preserving actual zero values.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "missing-sample-marker"
+  },
+  "exports": {
+    ".": "./missing-sample-marker.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "missing-sample-marker.js",
+    "missing-sample-marker.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
