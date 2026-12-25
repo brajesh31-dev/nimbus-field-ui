@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-star-visibility-count",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Track twelve manually observed points as individual toggles.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "star-visibility-count"
+  },
+  "exports": {
+    ".": "./star-visibility-count.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "star-visibility-count.js",
+    "star-visibility-count.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
