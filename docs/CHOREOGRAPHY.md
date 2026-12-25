@@ -68,6 +68,38 @@ Nimbus Field is a manual observation instrument collection, not a weather inform
 | Inspection Sequence | rack, tag, handle | Drag or button reorder physical tags; undo restores exact prior order. |
 | Field Pack Capacity | bag, pouches, scale | Total weight drives occupancy layers; limits prevent over-allocation, undo reverses. |
 
+| Daily Observation Calendar | calendar, marker, tab | Select and independently mark real local dates; month navigation preserves marks. |
+| Observation Timestamp | clock face and hands | Enter date/time/offset before apply; computed UTC and analog hands track committed value. |
+| Observation Note | notebook, pencil, clasp | Draft raises pencil; Save commits and undo restores text. |
+| Observation Tags | hook board and tags | Real normalized label list drives hanging tags, including deduplicated add/remove/undo. |
+| Weather Diary Filter | diary, divider tabs, lens | Actual filter intersection reveals only matching records. |
+| Reading Timeline | contact tray, carriage, pointer | Native slider scrubs actual snapshots and reverse moves back. |
+| Reading Compare | dual frame, dial, pointer | Two independent readings control signed delta, swap reverses it. |
+| Series Highlight | grid and two marker types | Checked series reveal actual point sets, without altering recorded values. |
+| Local Chart Range | graph channel and end stops | Bounded selection dims excluded observations; nulls stay distinct from zero. |
+| Observation Sorting | index tray, labels, direction key | Stable visual and DOM reorder; reverse preserves ties. |
+| Missing Sample Marker | wells, plugs, caps | Explicit missing caps preserve zero readings and raw source. |
+| Observation Approval | record slip, seal, latch | Separate review and approval; editing revokes previously confirmed snapshot. |
+| Observation Correction | twin record strip, slide, lever | Original stays fixed; apply/undo updates correction only. |
+| Station Bookmark | landscape booklet, ribbon, clip | Native selections reveal persisted local bookmarks. |
+| Observation Archive | archive box, record card, handle | Exact filters constrain record IDs; selecting reveals read-only index card. |
+
+| Field Navigation | sign, arrow, hinge | Real fragments update history, active link and mobile reveal; escape closes menu. |
+| Instrument Search | index plate, lens, pointer | Local query/category intersection drives true matching names. |
+| Collection Tabs | file folder, enamel and brass tabs | Roving tab focus and actual panels, kinetic tab marker. |
+| Local Preferences | switch panel, lever, dial | Unit and reduced-motion selections persist independently, with quiet motion. |
+| Observation Import | reader, data card, eject handle | File decoded as text and strictly parsed; card seats only after a valid preview; invalid import preserves applied data. |
+| Observation Export | printer, report slip, release latch | Local JSON/CSV preview matches actual downloadable file; note inclusion explicit. |
+| Report Field Selector | column board, selection markers, tab | Selection inserts marker and displays only chosen fields. |
+| Chart Label Editor | plot, label plate, clamp | Live draft never changes applied labels; apply/discard/undo preserve values. |
+| Local Image Attachment | slide frame, card, clip | Real decoded image fitted to frame; invalid replacement leaves existing attachment, remove releases URL. |
+| Sample Print Preview | report, roller, lever | Optional note and compact layout change actual local print document. |
+| Station Summary | board, readout dials, pin | Independent valid readings calculate exact committed extrema and mean. |
+| Shift Handover | clipboard, pen, clasp | Required draft moves to reviewed then confirmed snapshot; edit revokes confirmation. |
+| Field Report Builder | binder, insert cards, clamp | Chosen observations drive physical cards; exact reviewed rows are locked until edit. |
+| Report Checklist | lamp board, lens, lever | Three valid fields enable review; any edit revokes completion; real progress follows validity. |
+| Final Observation Board | instrument panel, readout plates, release lever | Four validated measurements make a reviewed, exact downloadable JSON snapshot; edit resets review. |
+
 ## Accessibility and timing
 
 Native buttons/ranges/radio groups/number inputs support keyboard use and disabled states; controls serialize canonical values via form-associated custom elements. Decorative instruments have hidden image layers and labels/outputs for the same state. Motion uses finite CSS transitions and reduced-motion rules; continuous animations (rotor/drop) are stopped for zero, disabled, or reduced motion. CSS transitions are brief, typically 220–450 ms, tuned by mechanism.
