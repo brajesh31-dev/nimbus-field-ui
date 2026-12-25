@@ -31,5 +31,14 @@
 | Twilight Observation | nimbus-twilight-observation | Calculate the duration of two manually observed clock times. |
 | Star Visibility Count | nimbus-star-visibility-count | Mark twelve individual observation points. |
 | Sky Photo Comparison | nimbus-sky-photo-comparison | Compare two local photographs with a reversible image reveal. |
+| Sampling Timer | nimbus-sampling-timer | Set a real local countdown and pause or reset. |
+| Observation Interval | nimbus-observation-interval | Set a constrained same-day observation window. |
+| Sample Count Stepper | nimbus-sample-count-stepper | Keep accepted and rejected sample counts independently. |
+| Sampling Sequence | nimbus-sampling-sequence | Reorder local observation steps by drag or keyboard. |
+| Instrument Readiness | nimbus-instrument-readiness | Record four preparation checks and enforce dependencies. |
+| Sample Label | nimbus-sample-label | Validate and apply a reviewed identifier and observation date. |
+| Sample Depth Range | nimbus-sample-depth-range | Constrain two measured depth limits and highlight their thickness. |
+| Measurement Replicate Grid | nimbus-measurement-replicate-grid | Calculate arithmetic mean of three independent readings. |
+| Measurement Median | nimbus-measurement-median | Compare sorted and original readings, highlight the median. |
 
-Current build: 30 of 90 target controls.
+Current build: 39 of 90 target controls.
