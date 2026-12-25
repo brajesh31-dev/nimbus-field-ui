@@ -40,5 +40,14 @@
 | Sample Depth Range | nimbus-sample-depth-range | Constrain two measured depth limits and highlight their thickness. |
 | Measurement Replicate Grid | nimbus-measurement-replicate-grid | Calculate arithmetic mean of three independent readings. |
 | Measurement Median | nimbus-measurement-median | Compare sorted and original readings, highlight the median. |
+| Measurement Spread | nimbus-measurement-spread | Show the range between minimum and maximum values. |
+| Outlier Review | nimbus-outlier-review | Mark sample exclusions while preserving all original observations. |
+| Sensor Offset | nimbus-sensor-offset | Apply separate calibration offsets to three channels. |
+| Sensor Precision | nimbus-sensor-precision | Change displayed decimal precision, preserving raw measurement. |
+| Field Unit Selector | nimbus-field-unit-selector | Choose a unit preset without altering recorded values. |
+| Measurement Uncertainty | nimbus-measurement-uncertainty | Compute bounds from a manual measurement and uncertainty. |
+| Station Marker | nimbus-station-marker | Place a local map pin with pointer and keyboard alternatives. |
+| Station Code | nimbus-station-code | Validate and apply a station identifier. |
+| Elevation Profile | nimbus-elevation-profile | Record four elevation observations and display their profile. |
 
-Current build: 39 of 90 target controls.
+Current build: 48 of 90 target controls.
