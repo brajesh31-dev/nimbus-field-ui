@@ -4,5 +4,8 @@
 | Wind Vane | nimbus-wind-vane | Set heading 0–359 degrees |
 | Temperature Threshold | nimbus-temperature-threshold | Compare signed Celsius readings |
 | Rain Gauge | nimbus-rain-gauge | Collect, undo and clear measured rainfall |
+| Pressure Calibration | nimbus-pressure-calibration | Offset a manual reading with exact correction. |
+| Cloud Cover Grid | nimbus-cloud-cover-grid | Record each sector independently. |
+| Dew Observation | nimbus-dew-observation | Inspect, wipe and restore marked wet zones. |
 
-Current build: 3 of 90 target controls.
+Current build: 6 of 90 target controls.
