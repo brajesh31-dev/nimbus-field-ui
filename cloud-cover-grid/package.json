@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-cloud-cover-grid",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cycle observed cloud forms across eight independent sky sectors.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "cloud-cover-grid"
+  },
+  "exports": {
+    ".": "./cloud-cover-grid.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "cloud-cover-grid.js",
+    "cloud-cover-grid.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
