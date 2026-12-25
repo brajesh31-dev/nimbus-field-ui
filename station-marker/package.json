@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-station-marker",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Place a marker on an illustrative local map by pointer or native range inputs.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "station-marker"
+  },
+  "exports": {
+    ".": "./station-marker.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "station-marker.js",
+    "station-marker.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
