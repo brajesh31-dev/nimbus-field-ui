@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sample-count-stepper",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Keep accepted and rejected sample counts independently with undo.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sample-count-stepper"
+  },
+  "exports": {
+    ".": "./sample-count-stepper.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sample-count-stepper.js",
+    "sample-count-stepper.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
