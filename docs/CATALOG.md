@@ -25,5 +25,11 @@
 | Sun Position Note | nimbus-sun-position-note | Record independent light azimuth and elevation. |
 | Horizon Survey | nimbus-horizon-survey | Record eight separate horizon elevation estimates. |
 | Lens Filter Comparison | nimbus-lens-filter-comparison | Compare neutral and warm optical appearances by dragging the reveal. |
+| Cloud Form Picker | nimbus-cloud-form-picker | Select independently observed cloud forms. |
+| Cloud Layer Arrangement | nimbus-cloud-layer-arrangement | Arrange and reverse the recorded cloud-layer order. |
+| Fog Observation Map | nimbus-fog-observation-map | Mark nine manual observation zones independently. |
+| Twilight Observation | nimbus-twilight-observation | Calculate the duration of two manually observed clock times. |
+| Star Visibility Count | nimbus-star-visibility-count | Mark twelve individual observation points. |
+| Sky Photo Comparison | nimbus-sky-photo-comparison | Compare two local photographs with a reversible image reveal. |
 
-Current build: 24 of 90 target controls.
+Current build: 30 of 90 target controls.
