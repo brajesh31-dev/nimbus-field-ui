@@ -1,0 +1,38 @@
+# Choreography & asset integration
+
+Nimbus Field is a manual observation instrument collection, not a weather information service. Every instrument exposes a native-accessible state and separate visual layers. Motion is derived from that state and may be reversed. The illustrated scene is decorative; values remain directly readable.
+
+| Instrument | Visual layers | State and reversal |
+|---|---|---|
+| Wind Vane | enamel face, needle, pivot | Shortest-arc bearing rotation; drag cancels to pre-drag state; native slider is equivalent. |
+| Temperature Threshold | metal thermometer, liquid, rotating clip, bulb | Reference and signed sample remain independent; sample-reference difference is recalculated. |
+| Rain Gauge | glass shell, water, scoop | Exact tenth-millimetre accumulation; undo restores previous total, empty preserves undo. |
+| Pressure Calibration | scale, needle, adjustment wheel | Offset rotates wheel and changes corrected pressure; independent raw sample, zero correction. |
+| Cloud Cover Grid | cirrus, cumulus, stratocumulus | Eight individual sectors cycle four states; tally and undo preserve exact classifications. |
+| Dew Observation | frosted plate, dew drops, wiper | Wet zones toggle; wipe moves over plate; undo restores all zones. |
+| Snow Depth | snow layer, metal ruler, depth marker | Marker and fill follow measured depth. Cancelled pointer set restores prior reading. |
+| Visibility Scope | lens housing, mountain, fog | Selected observation changes illustration opacity; unknown is an explicit state. |
+| Cup Anemometer | body, three-cup rotor, brass plate | Mean of three independent input speeds drives rotation rate; zero pauses. |
+| Gust Recorder | chart recorder, grid paper, orange peak marker | Chart plots all observed points, peak marker follows max; undo removes last recorded sample. |
+| Humidity Dial | analog face, blue pointer, droplet badge | Bounded circular pointer and equivalent range; pointer cancel restores previous value. |
+| Wind Rose Tally | field notebook, tally pegs | Direction counts are independent; ties shown explicitly; undo restores previous tally. |
+| Frost Tile | slate, crystal frost, inspection loupe | Quadrant coverage is independently estimated at quarter increments; four values averaged; undo. |
+| Ground Temperature Profile | layered soil, probe, clip | Focus selects the illustrated layer; independent observed values determine mean and spread. |
+| Thermal Unit Converter | two scales and brass rocker | Rocker reverses units while preserving canonical Celsius; display is rounded separately. |
+| Pressure Unit Converter | two enamel scales, selector | Selector slides to source unit; canonical hPa remains unchanged on reversal. |
+| Rain Rate Calculator | collector, stopwatch, water drop | Manual duration and amount produce arithmetic rate. Drop illustration follows rate and pauses at zero. |
+| Snow Water Ratio | snow tray, measuring cylinder, marker | Marker follows ratio comparison. Zero water explicitly produces undefined. |
+| Sky Aperture | optical body, iris, sky | Independent width and height control clipped view; linked adjustment keeps both equal. |
+| Light Intensity Meter | analog meter, dome, pointer | Auto selects smallest fitting scale; manual scale shows overrange without hiding input. |
+| Shadow Azimuth | ivory dial, gnomon, shadow | Shadow rotates to opposite entered bearing; reverse switches light / shadow direction. |
+| Sun Position Note | dome, sun token, ground | Azimuth and elevation map independently to illustrated dome position. |
+| Horizon Survey | ridge, sighting tool, marker | Each direction stores its measured angle; preview moves marker and undo restores prior sample. |
+| Lens Filter Comparison | neutral/amber lens rings, same original scene | Pointer and keyboard reveal control the split; swap reverses filter sides, center restores midpoint. |
+
+## Accessibility and timing
+
+Native buttons/ranges/radio groups/number inputs support keyboard use and disabled states; controls serialize canonical values via form-associated custom elements. Decorative instruments have hidden image layers and labels/outputs for the same state. Motion uses finite CSS transitions and reduced-motion rules; continuous animations (rotor/drop) are stopped for zero, disabled, or reduced motion. CSS transitions are brief, typically 220–450 ms, tuned by mechanism.
+
+## Provenance
+
+Each instrument artwork layer is an original generated asset, separated and exported to WebP. The gallery uses a separate original illustrated alpine field scene. No third-party soundtrack or external weather API is bundled.
