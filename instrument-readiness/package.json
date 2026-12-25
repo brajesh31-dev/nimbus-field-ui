@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-instrument-readiness",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record four local checks with actual prerequisites.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "instrument-readiness"
+  },
+  "exports": {
+    ".": "./instrument-readiness.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "instrument-readiness.js",
+    "instrument-readiness.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
