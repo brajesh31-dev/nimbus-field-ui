@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-station-code",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set and validate an independent station identifier.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "station-code"
+  },
+  "exports": {
+    ".": "./station-code.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "station-code.js",
+    "station-code.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
