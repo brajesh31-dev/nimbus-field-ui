@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-local-chart-range",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Constrain sample indices and compute a mean excluding missing data.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "local-chart-range"
+  },
+  "exports": {
+    ".": "./local-chart-range.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "local-chart-range.js",
+    "local-chart-range.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
