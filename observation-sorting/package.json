@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-sorting",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Stable sort of recorded sample rows by time or value.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-sorting"
+  },
+  "exports": {
+    ".": "./observation-sorting.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-sorting.js",
+    "observation-sorting.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
