@@ -29,6 +29,15 @@ import './fog-observation-map/fog-observation-map.js?v=27';
 import './twilight-observation/twilight-observation.js?v=30';
 import './star-visibility-count/star-visibility-count.js?v=30';
 import './sky-photo-comparison/sky-photo-comparison.js?v=30';
+import './sampling-timer/sampling-timer.js?v=33';
+import './observation-interval/observation-interval.js?v=33';
+import './sample-count-stepper/sample-count-stepper.js?v=33';
+import './sampling-sequence/sampling-sequence.js?v=36';
+import './instrument-readiness/instrument-readiness.js?v=36';
+import './sample-label/sample-label.js?v=36';
+import './sample-depth-range/sample-depth-range.js?v=39';
+import './measurement-replicate-grid/measurement-replicate-grid.js?v=39';
+import './measurement-median/measurement-median.js?v=39';
 const search=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#filter-count');const entries=[...document.querySelectorAll('.control')];
 function filter(){let q=search.value.trim().toLowerCase(),c=category.value;let shown=0;for(let e of entries){const h=e.querySelector('header');let text=h.textContent.toLowerCase(),cat=h.querySelector('span').textContent.split('·').at(-1).trim();let match=text.includes(q)&&(!c||c===cat);e.hidden=!match;if(match)shown++}count.textContent=shown+' shown'}
 search.addEventListener('input',filter);category.addEventListener('change',filter);document.querySelector('#reset-filters').addEventListener('click',()=>{search.value='';category.value='';filter()});
