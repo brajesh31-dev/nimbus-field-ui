@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-report-checklist",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Track four required report completion states from validated fields.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "report-checklist"
+  },
+  "exports": {
+    ".": "./report-checklist.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "report-checklist.js",
+    "report-checklist.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
