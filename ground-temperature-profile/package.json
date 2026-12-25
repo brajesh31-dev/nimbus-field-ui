@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-ground-temperature-profile",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record three manual ground temperatures and compare arithmetic mean and spread.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "ground-temperature-profile"
+  },
+  "exports": {
+    ".": "./ground-temperature-profile.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "ground-temperature-profile.js",
+    "ground-temperature-profile.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
