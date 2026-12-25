@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sample-depth-range",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Preserve ordered upper and lower depth limits, with a visible selected band.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sample-depth-range"
+  },
+  "exports": {
+    ".": "./sample-depth-range.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sample-depth-range.js",
+    "sample-depth-range.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
