@@ -49,5 +49,20 @@
 | Station Marker | nimbus-station-marker | Place a local map pin with pointer and keyboard alternatives. |
 | Station Code | nimbus-station-code | Validate and apply a station identifier. |
 | Elevation Profile | nimbus-elevation-profile | Record four elevation observations and display their profile. |
+| Terrain Aspect | nimbus-terrain-aspect | Record a manual compass bearing with a reversible pointer. |
+| Site Slope | nimbus-site-slope | Enter a signed slope angle and tilt a physical model. |
+| Coordinate Entry | nimbus-coordinate-entry | Validate decimal latitude and longitude before applying a local marker. |
+| Location Label | nimbus-location-label | Apply a validated location name and station code to a field sign. |
+| Shelter Orientation | nimbus-shelter-orientation | Compare two manual compass orientations and their shortest angular separation. |
+| Equipment Slot Tray | nimbus-equipment-slot-tray | Move equipment into free slots, preserving the inventory. |
+| Instrument Mount | nimbus-instrument-mount | Select a free mounting position while preserving occupied positions. |
+| Station Battery Log | nimbus-station-battery-log | Record observed battery capacity in a bounded reversible history. |
+| Calibration Date | nimbus-calibration-date | Stamp a validated calendar date, with independent draft and undo. |
+| Equipment Checklist | nimbus-equipment-checklist | Confirm inspected equipment only after all required items are marked. |
+| Inspection Sequence | nimbus-inspection-sequence | Reorder actual inspection tasks using drag or move buttons. |
+| Field Pack Capacity | nimbus-field-pack-capacity | Allocate equipment by mass while respecting the entered pack limit. |
+| Daily Observation Calendar | nimbus-daily-observation-calendar | Choose calendar dates and mark completed local observations. |
+| Observation Timestamp | nimbus-observation-timestamp | Validate a local date and time with an explicitly selected UTC offset. |
+| Observation Note | nimbus-observation-note | Edit, save, discard and undo independent local observation notes. |
 
-Current build: 48 of 90 target controls.
+Current build: 63 of 90 target controls.
