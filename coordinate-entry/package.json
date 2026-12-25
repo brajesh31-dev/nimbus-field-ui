@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-coordinate-entry",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Validate decimal latitude and longitude before applying a local marker.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "coordinate-entry"
+  },
+  "exports": {
+    ".": "./coordinate-entry.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "coordinate-entry.js",
+    "coordinate-entry.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
