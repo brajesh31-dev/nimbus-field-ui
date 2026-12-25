@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-station-bookmark",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Save independent local station bookmarks using physical ribbon markers.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "station-bookmark"
+  },
+  "exports": {
+    ".": "./station-bookmark.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "station-bookmark.js",
+    "station-bookmark.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
