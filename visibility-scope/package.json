@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-visibility-scope",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Select the farthest observed landmark in an illustrative scope.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "visibility-scope"
+  },
+  "exports": {
+    ".": "./visibility-scope.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "visibility-scope.js",
+    "visibility-scope.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
