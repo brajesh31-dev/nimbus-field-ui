@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-sampling-sequence",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Reorder an observation checklist using drag or native buttons.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "sampling-sequence"
+  },
+  "exports": {
+    ".": "./sampling-sequence.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "sampling-sequence.js",
+    "sampling-sequence.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
