@@ -23,6 +23,12 @@ import './shadow-azimuth/shadow-azimuth.js?v=21';
 import './sun-position-note/sun-position-note.js?v=24';
 import './horizon-survey/horizon-survey.js?v=24';
 import './lens-filter-comparison/lens-filter-comparison.js?v=24';
+import './cloud-form-picker/cloud-form-picker.js?v=27';
+import './cloud-layer-arrangement/cloud-layer-arrangement.js?v=27';
+import './fog-observation-map/fog-observation-map.js?v=27';
+import './twilight-observation/twilight-observation.js?v=30';
+import './star-visibility-count/star-visibility-count.js?v=30';
+import './sky-photo-comparison/sky-photo-comparison.js?v=30';
 const search=document.querySelector('#search'),category=document.querySelector('#category'),count=document.querySelector('#filter-count');const entries=[...document.querySelectorAll('.control')];
 function filter(){let q=search.value.trim().toLowerCase(),c=category.value;let shown=0;for(let e of entries){const h=e.querySelector('header');let text=h.textContent.toLowerCase(),cat=h.querySelector('span').textContent.split('·').at(-1).trim();let match=text.includes(q)&&(!c||c===cat);e.hidden=!match;if(match)shown++}count.textContent=shown+' shown'}
 search.addEventListener('input',filter);category.addEventListener('change',filter);document.querySelector('#reset-filters').addEventListener('click',()=>{search.value='';category.value='';filter()});
