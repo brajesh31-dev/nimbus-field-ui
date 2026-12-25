@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-interval",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Set an ordered start and end on the same day.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-interval"
+  },
+  "exports": {
+    ".": "./observation-interval.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-interval.js",
+    "observation-interval.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
