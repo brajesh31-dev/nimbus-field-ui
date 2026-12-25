@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-light-intensity-meter",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Enter measured lux and select automatic or manual scale.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "light-intensity-meter"
+  },
+  "exports": {
+    ".": "./light-intensity-meter.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "light-intensity-meter.js",
+    "light-intensity-meter.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
