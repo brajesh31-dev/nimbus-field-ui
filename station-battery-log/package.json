@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-station-battery-log",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Record observed battery capacity in a bounded reversible history.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "station-battery-log"
+  },
+  "exports": {
+    ".": "./station-battery-log.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "station-battery-log.js",
+    "station-battery-log.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
