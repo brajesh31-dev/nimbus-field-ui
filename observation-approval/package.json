@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-observation-approval",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Review and confirm an exact local observation snapshot.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "observation-approval"
+  },
+  "exports": {
+    ".": "./observation-approval.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "observation-approval.js",
+    "observation-approval.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
