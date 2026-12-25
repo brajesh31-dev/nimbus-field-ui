@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-field-navigation",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Use real fragment navigation with mobile menu and active state.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "field-navigation"
+  },
+  "exports": {
+    ".": "./field-navigation.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "field-navigation.js",
+    "field-navigation.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
