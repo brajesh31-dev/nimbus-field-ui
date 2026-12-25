@@ -42,6 +42,32 @@ Nimbus Field is a manual observation instrument collection, not a weather inform
 | Instrument Readiness | open case, modules, latch | Each check controls a visual slot; reference depends on power/inventory. |
 | Sample Label | archival tag, loop, stamp | Draft validation, apply snapshot, stamp movement, discard restores reviewed data. |
 
+| Sample Depth Range | core, upper and lower markers | Limits maintain a valid one-centimetre interval, linked to the displayed sample. |
+| Measurement Replicate Grid | sample tray and reading tiles | Inputs update arithmetic mean; values remain individually editable. |
+| Measurement Median | tray, tokens and indicator | Actual recorded values sort and return to input order; median stays unchanged. |
+| Measurement Spread | comparison rail and markers | Dynamic extrema and range track editable observations. |
+| Outlier Review | specimen, review frame, marker | Toggle inclusion without deleting observations; include-all restores original mean. |
+| Sensor Offset | calibrated dial, pointer, marker | Select sensor and adjust only its correction; zero restores selected reference. |
+| Sensor Precision | instrument frame, display and scale | Display digits may change; raw value never changes. |
+| Field Unit Selector | three instrument tokens | Selection changes unit metadata, not entered values. |
+| Measurement Uncertainty | caliper, scale, marker | Endpoints represent entered estimate ± uncertainty. |
+| Station Marker | map, pin, indicator | Drag or keyboard edit local percentage coordinates; center restores midpoint. |
+| Station Code | blank tag, ink stamp, clip | Validate draft and apply only valid station identifier. |
+| Elevation Profile | terrain, profile markers | Four editable samples change the profile and exact min/max. |
+| Terrain Aspect | relief disc, compass bezel, pointer | The pointer uses shortest-path rotation; opposite bearing wraps at 360°. |
+| Site Slope | slate base, hinged plate, protractor | Plate tilts with signed angle and returns to level. |
+| Coordinate Entry | graticule, pin, brass locator | Apply valid decimal coordinates; invalid and discarded drafts do not move pin. |
+| Location Label | enamel sign, code strip, latch | Draft raises latch; apply updates label; undo restores exact previous values. |
+| Shelter Orientation | platform, shelter, pointer | Building and proposed bearing turn independently; swap reverses comparison. |
+| Equipment Slot Tray | fitted case, two instruments | Actual occupancy drives translated tools; only free slots accept moves; undo restores allocation. |
+| Instrument Mount | mast, sensor, lock | Sensor translates between free positions; occupied mount remains locked. |
+| Station Battery Log | gauge, fill, lever | Fill reveals latest recorded percent; bounded log supports undo. |
+| Calibration Date | tag, stamp, clip | Valid date settles stamp; independent draft and undo preserve reviewed date. |
+
+| Equipment Checklist | clipboard, check tokens, stamp | Four real checks reveal corresponding tokens; editing invalidates completed review. |
+| Inspection Sequence | rack, tag, handle | Drag or button reorder physical tags; undo restores exact prior order. |
+| Field Pack Capacity | bag, pouches, scale | Total weight drives occupancy layers; limits prevent over-allocation, undo reverses. |
+
 ## Accessibility and timing
 
 Native buttons/ranges/radio groups/number inputs support keyboard use and disabled states; controls serialize canonical values via form-associated custom elements. Decorative instruments have hidden image layers and labels/outputs for the same state. Motion uses finite CSS transitions and reduced-motion rules; continuous animations (rotor/drop) are stopped for zero, disabled, or reduced motion. CSS transitions are brief, typically 220–450 ms, tuned by mechanism.
