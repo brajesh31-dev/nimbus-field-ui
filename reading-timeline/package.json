@@ -1,0 +1,29 @@
+{
+  "name": "@brajesh31-dev/nimbus-reading-timeline",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Scrub four recorded snapshots through a tactile timeline.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/nimbus-field-ui.git",
+    "directory": "reading-timeline"
+  },
+  "exports": {
+    ".": "./reading-timeline.js",
+    "./demo": "./index.html"
+  },
+  "files": [
+    "reading-timeline.js",
+    "reading-timeline.css",
+    "index.html",
+    "demo.css",
+    "art",
+    "README.md",
+    "NOTICE.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
+}
